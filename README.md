@@ -1,4 +1,4 @@
-# accessibility-fix
+# accessibility-fix-skill
 
 A Claude skill for fixing web accessibility (WCAG 2.2) issues in real code, with WordPress as the default target.
 
